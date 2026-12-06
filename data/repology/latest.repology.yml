@@ -1,16 +1,4 @@
 - repo: aur
-  srcname: git-trim
-  binname: git-trim
-  visiblename: git-trim
-  version: 0.4.3
-  origversion: 0.4.3-1
-  status: outdated
-  summary: Trims your git remote tracking branches
-  maintainers:
-    - wezm@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: git-trim-bin
   binname: git-trim-bin
   visiblename: git-trim-bin
@@ -20,6 +8,18 @@
   summary: Trims your git remote tracking branches
   maintainers:
     - omjadas@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: git-trim
+  binname: git-trim
+  visiblename: git-trim
+  version: 0.4.3
+  origversion: 0.4.3-1
+  status: outdated
+  summary: Trims your git remote tracking branches
+  maintainers:
+    - wezm@aur
   licenses:
     - MIT
 - repo: homebrew
@@ -74,6 +74,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: git-trim
+  visiblename: git-trim
+  version: 0.4.4
+  origversion: null
+  status: newest
+  summary: Automatically trims your branches whose tracking remote refs are merged or gone
+  maintainers:
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: git-trim
   visiblename: git-trim
   version: 0.4.4
